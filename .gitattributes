@@ -1,0 +1,6 @@
+Datasets/MNIST filter=lfs diff=lfs merge=lfs -text
+*.npz filter=lfs diff=lfs merge=lfs -text
+*.npy filter=lfs diff=lfs merge=lfs -text
+*.pth filter=lfs diff=lfs merge=lfs -text
+experiments/Adversarial_attacks/Data_Poisoning/mnist_data/MNIST/raw filter=lfs diff=lfs merge=lfs -text
+Datasets/AZ_23 filter=lfs diff=lfs merge=lfs -text
